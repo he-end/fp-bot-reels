@@ -1,0 +1,11 @@
+#env
+.env
+
+#video file
+data/
+assets/
+
+#binary file
+setup
+mybot-reels
+options
